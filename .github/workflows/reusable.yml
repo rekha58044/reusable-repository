@@ -1,0 +1,10 @@
+name: reusable workflow
+on: workflow_call
+jobs:
+  reusable-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout code
+        uses: actions/checkout@v4
+      - name: display the message
+        run: echo "this is reusable workflow"

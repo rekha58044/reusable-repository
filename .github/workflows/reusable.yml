@@ -1,6 +1,6 @@
 name: reusable workflow
 on: 
- workflow_dispatch:
+ workflow_call:
   inputs:
     environment:
       description: variable to enter env name

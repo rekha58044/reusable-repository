@@ -5,7 +5,8 @@ on:
     environment:
       description: variable to enter env name
       type: string
-      required: true
+      required: false
+      default: development
 jobs:
   reusable-job:
     runs-on: ubuntu-latest
